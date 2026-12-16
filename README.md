@@ -2,5 +2,5 @@
 
 Repositorio de Aplicaciones Móviles - UNI
 
-Curso de Aplicaciones Móviles.
+Curso de Aplicaciones Móviles
 
